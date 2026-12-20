@@ -12,14 +12,14 @@ A collection of Python practice scripts, exercises, and mini-projects.
 
 | Metric | Value |
 | :--- | :--- |
-| Python Files | 0 |
+| Python Files | 1 |
 | Stars | 0 |
 | Forks | 0 |
-| Last Updated | 2026-12-20 05:57 UTC (via `push`) |
+| Last Updated | 2026-12-20 06:18 UTC (via `push`) |
 
 ### Practice Files
 
-_No Python practice files added yet. Add `.py` files and push to see them listed here automatically._
+- [unit-1/core_basic_programs.py](./unit-1/core_basic_programs.py)
 
 <!-- AUTO-UPDATE:END -->
 
