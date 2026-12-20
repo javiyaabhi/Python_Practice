@@ -45,8 +45,8 @@ print("meter into KM: ", num/1000,"KM.")
 
 #Q8 Write a program to find area of a rectangle.
 
-l = eval(input("Enter value of L:"))
-b = eval(input("Enter value of B:"))
+l = float(input("Enter value of L:"))
+b = float(input("Enter value of B:"))
 
 area = l*b
 
@@ -54,19 +54,17 @@ print("The area of rectangle is:", area)
 
 #Q9 Write a program to find volume of cube.
 
-l = eval(input("Enter value of L:"))
-b = eval(input("Enter value of B:"))
-h = eval(input("ENter value of H:"))
+side = float(input("Enter value of side:"))
 
-cube = l*b*h
+cube = side ** 3
 
 print("The Volume of cube:",cube)
 
 #Q10 write a program to find area of triangle.
 
 
-l = eval(input("Enter value of L:"))
-b = eval(input("Enter value of B:"))
+l = float(input("Enter value of L:"))
+b = float(input("Enter value of B:"))
 
 triangle = (l*b)/2
 
@@ -74,7 +72,7 @@ print("The Area of triangle is:",triangle)
 
 # Q11 WAP to convert the given temperature from Fahrenheit to Celsius
 
-f = eval(input("enter the value of the fahrenheit:"))
+f = float(input("enter the value of the fahrenheit:"))
 
 c=(f-32)/1.8
 
@@ -83,7 +81,7 @@ print("the celsius is :",round(c,2),"c")
 #Q12 WAP to convert temperature from Celsius to Fahrenheit where temperature
 # in Celsius is entered by user.
 
-c = eval(input("enter value of celsius :"))
+c = float(input("enter value of celsius :"))
 
 f = c*(9/5)+32
 
@@ -92,7 +90,7 @@ print("the Fahrenheit is : ",f)
 # Q13 Take a number as user input and convert it into Binary, Octal and
 # Hexadecimal numbers
 
-num = eval(input("enter the number in decimal :"))
+num = int(input("enter the number in decimal :"))
 
 print("the binary number is :",bin(num))
 print("the octal number is :",oct(num))
@@ -129,16 +127,16 @@ print("Binary OR :",num1 | num2)
 
 # Q17 Write a program to calculate area of circle. (pi*r*r)
 
-r = int(input("enter value of R :"))
+r = float(input("enter value of R :"))
 pi = 3.14
 
 print("the area of circle is :", pi*r*r)
 
-# Q18 Write a program in C to calculate simple interest
+# Q18 Write a program in python to calculate simple interest
 
-p = int(input("enter value of P ="))
-r = int(input("enter value of R ="))
-n = int(input("enter value of N ="))
+p = float(input("enter value of P ="))
+r = float(input("enter value of R ="))
+n = float(input("enter value of N ="))
 
 si = (p*r*n)/100
 
