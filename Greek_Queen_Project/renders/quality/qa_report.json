@@ -1,0 +1,1156 @@
+{
+  "checks": [
+    [
+      "Head bilateral symmetry",
+      "PASS",
+      "mean mirror error 0.0000 mm over 18314 verts"
+    ],
+    [
+      "Paired symmetry arms L\u2194R",
+      "PASS",
+      "mean 0.000 mm, max 0.000 mm"
+    ],
+    [
+      "Paired symmetry legs L\u2194R",
+      "PASS",
+      "mean 0.000 mm, max 0.000 mm"
+    ],
+    [
+      "Paired symmetry feet L\u2194R",
+      "PASS",
+      "mean 0.078 mm, max 1.039 mm"
+    ],
+    [
+      "Paired symmetry ears L\u2194R",
+      "PASS",
+      "mean 0.000 mm, max 0.000 mm"
+    ],
+    [
+      "Proportion total_height_m",
+      "PASS",
+      "+1.10% vs anatomy sheet"
+    ],
+    [
+      "Proportion head_height_m",
+      "PASS",
+      "+0.92% vs anatomy sheet"
+    ],
+    [
+      "Proportion shoulder_width_m",
+      "PASS",
+      "-3.97% vs anatomy sheet"
+    ],
+    [
+      "Proportion waist_width_m",
+      "PASS",
+      "+3.90% vs anatomy sheet"
+    ],
+    [
+      "Proportion hip_width_m",
+      "PASS",
+      "-2.70% vs anatomy sheet"
+    ],
+    [
+      "Camera set",
+      "PASS",
+      "10 cameras"
+    ],
+    [
+      "Required materials",
+      "PASS",
+      "9/9 present"
+    ],
+    [
+      "Intersection Hair_Mass\u00d7Body_Head",
+      "PASS",
+      "8292 pairs (intended contact)"
+    ],
+    [
+      "Intersection Crown_Band\u00d7Body_Head",
+      "PASS",
+      "0 overlapping face pairs"
+    ],
+    [
+      "Intersection Dress_Chiton\u00d7Body_Torso",
+      "PASS",
+      "0 overlapping face pairs"
+    ],
+    [
+      "Intersection Dress_Apoptygma\u00d7Body_Torso",
+      "PASS",
+      "0 overlapping face pairs"
+    ],
+    [
+      "Intersection Belt_Gold\u00d7Dress_Apoptygma",
+      "PASS",
+      "0 pairs (intended contact)"
+    ],
+    [
+      "Intersection Body_Hand_R\u00d7Sceptre_Shaft",
+      "PASS",
+      "272 pairs (intended contact)"
+    ],
+    [
+      "Intersection Cape_Crimson\u00d7Body_Arm_L",
+      "PASS",
+      "0 overlapping face pairs"
+    ],
+    [
+      "Intersection Hair_Strands\u00d7Body_Head",
+      "PASS",
+      "0 pairs (intended contact)"
+    ],
+    [
+      "Intersection Dress_Chiton\u00d7Body_Leg_L",
+      "PASS",
+      "0 overlapping face pairs"
+    ],
+    [
+      "Intersection Dress_Chiton\u00d7Body_Leg_R",
+      "PASS",
+      "0 overlapping face pairs"
+    ],
+    [
+      "Intersection Dress_Chiton\u00d7Body_Arm_L",
+      "PASS",
+      "661 pairs (intended contact)"
+    ],
+    [
+      "Intersection Dress_Chiton\u00d7Body_Arm_R",
+      "PASS",
+      "668 pairs (intended contact)"
+    ],
+    [
+      "Intersection Sash_Blue\u00d7Dress_Chiton",
+      "PASS",
+      "0 overlapping face pairs"
+    ],
+    [
+      "Intersection Sash_Tail\u00d7Dress_Chiton",
+      "PASS",
+      "0 overlapping face pairs"
+    ],
+    [
+      "Render deliverables",
+      "PASS",
+      "10 PNG renders"
+    ],
+    [
+      "Total scene triangles",
+      "PASS",
+      "1,318,732"
+    ]
+  ],
+  "scene": {
+    "cameras": [
+      {
+        "name": "CAM_Body_Back",
+        "lens_mm": 85.0
+      },
+      {
+        "name": "CAM_Body_Front",
+        "lens_mm": 85.0
+      },
+      {
+        "name": "CAM_Body_Side",
+        "lens_mm": 85.0
+      },
+      {
+        "name": "CAM_Body_ThreeQuarter",
+        "lens_mm": 85.0
+      },
+      {
+        "name": "CAM_Face_45L",
+        "lens_mm": 100.0
+      },
+      {
+        "name": "CAM_Face_45R",
+        "lens_mm": 100.0
+      },
+      {
+        "name": "CAM_Face_Front_Closeup",
+        "lens_mm": 100.0
+      },
+      {
+        "name": "CAM_Face_Profile_L",
+        "lens_mm": 100.0
+      },
+      {
+        "name": "CAM_Face_Profile_R",
+        "lens_mm": 100.0
+      },
+      {
+        "name": "CAM_Presentation",
+        "lens_mm": 70.0
+      }
+    ],
+    "cameras_missing": [],
+    "lights": [
+      {
+        "name": "LGT_Fill",
+        "type": "AREA",
+        "energy": 90.0
+      },
+      {
+        "name": "LGT_Key",
+        "type": "AREA",
+        "energy": 420.0
+      },
+      {
+        "name": "LGT_Kick",
+        "type": "AREA",
+        "energy": 70.0
+      },
+      {
+        "name": "LGT_Rim",
+        "type": "AREA",
+        "energy": 300.0
+      },
+      {
+        "name": "LGT_Top",
+        "type": "AREA",
+        "energy": 130.0
+      }
+    ],
+    "render_engine": "CYCLES",
+    "resolution": [
+      1000,
+      1400
+    ],
+    "world": "GQ_World"
+  },
+  "objects": [
+    {
+      "name": "Belt_Gem_Setting",
+      "collection": "GQ_Regalia",
+      "base_verts": 1242,
+      "evaluated_verts": 4982,
+      "evaluated_tris": 9960,
+      "materials": [
+        "M_Gold"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Belt_Gold",
+      "collection": "GQ_Clothing",
+      "base_verts": 360,
+      "evaluated_verts": 1296,
+      "evaluated_tris": 2592,
+      "materials": [
+        "M_Gold"
+      ],
+      "modifiers": [
+        "SOLIDIFY",
+        "BEVEL"
+      ]
+    },
+    {
+      "name": "Belt_Sapphire",
+      "collection": "GQ_Regalia",
+      "base_verts": 25,
+      "evaluated_verts": 25,
+      "evaluated_tris": 46,
+      "materials": [
+        "M_Sapphire"
+      ],
+      "modifiers": [
+        "NODES"
+      ]
+    },
+    {
+      "name": "Body_Arm_L",
+      "collection": "GQ_Character",
+      "base_verts": 1290,
+      "evaluated_verts": 5210,
+      "evaluated_tris": 10416,
+      "materials": [
+        "M_Skin"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Body_Arm_R",
+      "collection": "GQ_Character",
+      "base_verts": 1290,
+      "evaluated_verts": 5210,
+      "evaluated_tris": 10416,
+      "materials": [
+        "M_Skin"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Body_Ear_L.001",
+      "collection": "GQ_Character_Face",
+      "base_verts": 3344,
+      "evaluated_verts": 13294,
+      "evaluated_tris": 26392,
+      "materials": [
+        "M_Skin"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Body_Ear_R.001",
+      "collection": "GQ_Character_Face",
+      "base_verts": 3344,
+      "evaluated_verts": 13294,
+      "evaluated_tris": 26392,
+      "materials": [
+        "M_Skin"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Body_Foot_L",
+      "collection": "GQ_Character",
+      "base_verts": 242,
+      "evaluated_verts": 1010,
+      "evaluated_tris": 2016,
+      "materials": [
+        "M_Skin"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Body_Foot_R",
+      "collection": "GQ_Character",
+      "base_verts": 242,
+      "evaluated_verts": 1010,
+      "evaluated_tris": 2016,
+      "materials": [
+        "M_Skin"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Body_Hand_L",
+      "collection": "GQ_Character",
+      "base_verts": 844,
+      "evaluated_verts": 3500,
+      "evaluated_tris": 6976,
+      "materials": [
+        "M_Skin"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Body_Hand_R",
+      "collection": "GQ_Character",
+      "base_verts": 844,
+      "evaluated_verts": 3500,
+      "evaluated_tris": 6976,
+      "materials": [
+        "M_Skin"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Body_Head",
+      "collection": "GQ_Character_Face",
+      "base_verts": 18314,
+      "evaluated_verts": 294338,
+      "evaluated_tris": 588672,
+      "materials": [
+        "M_Skin_Face"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Body_Leg_L",
+      "collection": "GQ_Character",
+      "base_verts": 1150,
+      "evaluated_verts": 4650,
+      "evaluated_tris": 9296,
+      "materials": [
+        "M_Skin"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Body_Leg_R",
+      "collection": "GQ_Character",
+      "base_verts": 1150,
+      "evaluated_verts": 4650,
+      "evaluated_tris": 9296,
+      "materials": [
+        "M_Skin"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Body_Torso",
+      "collection": "GQ_Character",
+      "base_verts": 1458,
+      "evaluated_verts": 5938,
+      "evaluated_tris": 11872,
+      "materials": [
+        "M_Skin"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Brows",
+      "collection": "GQ_Hair",
+      "base_verts": 15120,
+      "evaluated_verts": 15120,
+      "evaluated_tris": 20160,
+      "materials": [
+        "M_BrowLash"
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "Cape_Clasps",
+      "collection": "GQ_Clothing",
+      "base_verts": 524,
+      "evaluated_verts": 524,
+      "evaluated_tris": 1040,
+      "materials": [
+        "M_Gold"
+      ],
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    {
+      "name": "Cape_Crimson",
+      "collection": "GQ_Clothing",
+      "base_verts": 1260,
+      "evaluated_verts": 10074,
+      "evaluated_tris": 20144,
+      "materials": [
+        "M_Cape_Crimson"
+      ],
+      "modifiers": [
+        "SOLIDIFY",
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Cape_Trim",
+      "collection": "GQ_Clothing",
+      "base_verts": 898,
+      "evaluated_verts": 898,
+      "evaluated_tris": 1792,
+      "materials": [
+        "M_Gold"
+      ],
+      "modifiers": [
+        "NODES"
+      ]
+    },
+    {
+      "name": "Crown_Band",
+      "collection": "GQ_Regalia",
+      "base_verts": 512,
+      "evaluated_verts": 2048,
+      "evaluated_tris": 4096,
+      "materials": [
+        "M_Gold"
+      ],
+      "modifiers": [
+        "SOLIDIFY",
+        "BEVEL"
+      ]
+    },
+    {
+      "name": "Crown_Beads",
+      "collection": "GQ_Regalia",
+      "base_verts": 3240,
+      "evaluated_verts": 3240,
+      "evaluated_tris": 6300,
+      "materials": [
+        "M_Gold"
+      ],
+      "modifiers": [
+        "NODES"
+      ]
+    },
+    {
+      "name": "Crown_Emerald_L",
+      "collection": "GQ_Regalia",
+      "base_verts": 25,
+      "evaluated_verts": 25,
+      "evaluated_tris": 46,
+      "materials": [
+        "M_Emerald"
+      ],
+      "modifiers": [
+        "NODES"
+      ]
+    },
+    {
+      "name": "Crown_Emerald_R",
+      "collection": "GQ_Regalia",
+      "base_verts": 25,
+      "evaluated_verts": 25,
+      "evaluated_tris": 46,
+      "materials": [
+        "M_Emerald"
+      ],
+      "modifiers": [
+        "NODES"
+      ]
+    },
+    {
+      "name": "Crown_Plaque",
+      "collection": "GQ_Regalia",
+      "base_verts": 481,
+      "evaluated_verts": 687,
+      "evaluated_tris": 1320,
+      "materials": [
+        "M_Gold"
+      ],
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    {
+      "name": "Crown_Prongs",
+      "collection": "GQ_Regalia",
+      "base_verts": 312,
+      "evaluated_verts": 312,
+      "evaluated_tris": 576,
+      "materials": [
+        "M_Gold"
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "Crown_Sapphire",
+      "collection": "GQ_Regalia",
+      "base_verts": 25,
+      "evaluated_verts": 25,
+      "evaluated_tris": 46,
+      "materials": [
+        "M_Sapphire"
+      ],
+      "modifiers": [
+        "NODES"
+      ]
+    },
+    {
+      "name": "Dress_Apoptygma",
+      "collection": "GQ_Clothing",
+      "base_verts": 672,
+      "evaluated_verts": 5376,
+      "evaluated_tris": 10752,
+      "materials": [
+        "M_Fabric_White"
+      ],
+      "modifiers": [
+        "SOLIDIFY",
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Dress_Chiton",
+      "collection": "GQ_Clothing",
+      "base_verts": 1920,
+      "evaluated_verts": 15360,
+      "evaluated_tris": 30720,
+      "materials": [
+        "M_Fabric_White"
+      ],
+      "modifiers": [
+        "SOLIDIFY",
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Dress_Straps",
+      "collection": "GQ_Clothing",
+      "base_verts": 704,
+      "evaluated_verts": 2860,
+      "evaluated_tris": 5712,
+      "materials": [
+        "M_Fabric_White"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Eyelids",
+      "collection": "GQ_Character_Face",
+      "base_verts": 1296,
+      "evaluated_verts": 10368,
+      "evaluated_tris": 20736,
+      "materials": [
+        "M_Skin"
+      ],
+      "modifiers": [
+        "SOLIDIFY",
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Eyes",
+      "collection": "GQ_Character_Face",
+      "base_verts": 4328,
+      "evaluated_verts": 4328,
+      "evaluated_tris": 8448,
+      "materials": [
+        "M_Eye_Sclera",
+        "M_Eye_Iris",
+        "M_Eye_Pupil"
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "Hair_Chignon",
+      "collection": "GQ_Hair",
+      "base_verts": 770,
+      "evaluated_verts": 3170,
+      "evaluated_tris": 6336,
+      "materials": [
+        "M_Hair"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Hair_FaceLocks",
+      "collection": "GQ_Hair",
+      "base_verts": 2376,
+      "evaluated_verts": 2376,
+      "evaluated_tris": 4416,
+      "materials": [
+        "M_Hair"
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "Hair_Fall",
+      "collection": "GQ_Hair",
+      "base_verts": 2288,
+      "evaluated_verts": 8925,
+      "evaluated_tris": 17400,
+      "materials": [
+        "M_Hair"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Hair_Layers",
+      "collection": "GQ_Hair",
+      "base_verts": 2288,
+      "evaluated_verts": 8925,
+      "evaluated_tris": 17400,
+      "materials": [
+        "M_Hair"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Hair_Mass",
+      "collection": "GQ_Hair",
+      "base_verts": 10395,
+      "evaluated_verts": 83490,
+      "evaluated_tris": 166976,
+      "materials": [
+        "M_Hair"
+      ],
+      "modifiers": [
+        "SOLIDIFY",
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Hair_Strands",
+      "collection": "GQ_Hair",
+      "base_verts": 105192,
+      "evaluated_verts": 105192,
+      "evaluated_tris": 179584,
+      "materials": [
+        "M_Hair_Strands"
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "Lashes",
+      "collection": "GQ_Hair",
+      "base_verts": 1728,
+      "evaluated_verts": 1728,
+      "evaluated_tris": 2304,
+      "materials": [
+        "M_BrowLash"
+      ],
+      "modifiers": []
+    },
+    {
+      "name": "Sash_Blue",
+      "collection": "GQ_Clothing",
+      "base_verts": 480,
+      "evaluated_verts": 3840,
+      "evaluated_tris": 7680,
+      "materials": [
+        "M_Sash_Blue"
+      ],
+      "modifiers": [
+        "SOLIDIFY",
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Sash_Clasp",
+      "collection": "GQ_Clothing",
+      "base_verts": 362,
+      "evaluated_verts": 362,
+      "evaluated_tris": 720,
+      "materials": [
+        "M_Gold"
+      ],
+      "modifiers": [
+        "BEVEL"
+      ]
+    },
+    {
+      "name": "Sash_Tail",
+      "collection": "GQ_Clothing",
+      "base_verts": 338,
+      "evaluated_verts": 2698,
+      "evaluated_tris": 5392,
+      "materials": [
+        "M_Sash_Blue"
+      ],
+      "modifiers": [
+        "SOLIDIFY",
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Sceptre_Collars",
+      "collection": "GQ_Regalia",
+      "base_verts": 6210,
+      "evaluated_verts": 24910,
+      "evaluated_tris": 49800,
+      "materials": [
+        "M_Sceptre_Metal"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Sceptre_Cup",
+      "collection": "GQ_Regalia",
+      "base_verts": 201,
+      "evaluated_verts": 801,
+      "evaluated_tris": 1520,
+      "materials": [
+        "M_Sceptre_Metal"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Sceptre_Finial",
+      "collection": "GQ_Regalia",
+      "base_verts": 50,
+      "evaluated_verts": 226,
+      "evaluated_tris": 448,
+      "materials": [
+        "M_Sceptre_Metal"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    },
+    {
+      "name": "Sceptre_Gem",
+      "collection": "GQ_Regalia",
+      "base_verts": 738,
+      "evaluated_verts": 738,
+      "evaluated_tris": 1472,
+      "materials": [
+        "M_Sceptre_Gem"
+      ],
+      "modifiers": [
+        "NODES"
+      ]
+    },
+    {
+      "name": "Sceptre_Shaft",
+      "collection": "GQ_Regalia",
+      "base_verts": 242,
+      "evaluated_verts": 1010,
+      "evaluated_tris": 2016,
+      "materials": [
+        "M_Sceptre_Metal"
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ]
+    }
+  ],
+  "total_evaluated_tris": 1318732,
+  "proportions": {
+    "measured": {
+      "total_height_m": 1.7389026426244527,
+      "head_height_m": 0.21799147129058838,
+      "shoulder_width_m": 0.343799352645874,
+      "waist_width_m": 0.25351688265800476,
+      "hip_width_m": 0.33470335602760315,
+      "heads_tall": 7.976929704311457,
+      "eye_line_from_chin_ratio": 0.532133548064277
+    },
+    "reference": {
+      "total_height_m": 1.72,
+      "head_height_m": 0.216,
+      "shoulder_width_m": 0.358,
+      "waist_width_m": 0.244,
+      "hip_width_m": 0.344
+    },
+    "deviation_pct": {
+      "total_height_m": 1.1,
+      "head_height_m": 0.92,
+      "shoulder_width_m": -3.97,
+      "waist_width_m": 3.9,
+      "hip_width_m": -2.7
+    }
+  },
+  "symmetry": {
+    "Body_Head (self)": {
+      "mean_mm": 3.6090380275332785e-06,
+      "p95_mm": 3.725290298461914e-06,
+      "max_mm": 0.00011944189282075968,
+      "vertices": 18314
+    },
+    "Body_Torso (self)": {
+      "mean_mm": 7.705907390151476e-06,
+      "p95_mm": 5.960646376479417e-05,
+      "max_mm": 0.00012013700256829907,
+      "vertices": 1458
+    }
+  },
+  "paired_symmetry": {
+    "arms L\u2194R": {
+      "mean_mm": 9.19803567334293e-06,
+      "p95_mm": 0.00011920928955078125,
+      "max_mm": 0.00012013700256829907,
+      "vertices": 1290
+    },
+    "legs L\u2194R": {
+      "mean_mm": 4.148352420221944e-06,
+      "p95_mm": 2.9802322387695312e-05,
+      "max_mm": 6.143906006172983e-05,
+      "vertices": 1150
+    },
+    "feet L\u2194R": {
+      "mean_mm": 0.07757775067747237,
+      "p95_mm": 0.7095821580151096,
+      "max_mm": 1.038757269270718,
+      "vertices": 242
+    },
+    "ears L\u2194R": {
+      "mean_mm": 2.1706060346256292e-06,
+      "p95_mm": 7.508562660518692e-06,
+      "max_mm": 0.00011944189282075968,
+      "vertices": 3344
+    }
+  },
+  "topology": {
+    "Body_Head": {
+      "verts": 18314,
+      "faces": 18480,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "loose_verts": 0
+    },
+    "Body_Torso": {
+      "verts": 1458,
+      "faces": 1512,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "loose_verts": 0
+    },
+    "Dress_Chiton": {
+      "verts": 1920,
+      "faces": 1824,
+      "boundary_edges": 192,
+      "non_manifold_edges": 0,
+      "loose_verts": 0
+    },
+    "Cape_Crimson": {
+      "verts": 1260,
+      "faces": 1162,
+      "boundary_edges": 194,
+      "non_manifold_edges": 0,
+      "loose_verts": 0
+    },
+    "Hair_Mass": {
+      "verts": 10395,
+      "faces": 10340,
+      "boundary_edges": 276,
+      "non_manifold_edges": 0,
+      "loose_verts": 0
+    }
+  },
+  "intersections": [
+    {
+      "a": "Hair_Mass",
+      "b": "Body_Head",
+      "overlapping_face_pairs": 8292
+    },
+    {
+      "a": "Crown_Band",
+      "b": "Body_Head",
+      "overlapping_face_pairs": 0
+    },
+    {
+      "a": "Dress_Chiton",
+      "b": "Body_Torso",
+      "overlapping_face_pairs": 0
+    },
+    {
+      "a": "Dress_Apoptygma",
+      "b": "Body_Torso",
+      "overlapping_face_pairs": 0
+    },
+    {
+      "a": "Belt_Gold",
+      "b": "Dress_Apoptygma",
+      "overlapping_face_pairs": 0
+    },
+    {
+      "a": "Body_Hand_R",
+      "b": "Sceptre_Shaft",
+      "overlapping_face_pairs": 272
+    },
+    {
+      "a": "Cape_Crimson",
+      "b": "Body_Arm_L",
+      "overlapping_face_pairs": 0
+    },
+    {
+      "a": "Hair_Strands",
+      "b": "Body_Head",
+      "overlapping_face_pairs": 0
+    },
+    {
+      "a": "Dress_Chiton",
+      "b": "Body_Leg_L",
+      "overlapping_face_pairs": 0
+    },
+    {
+      "a": "Dress_Chiton",
+      "b": "Body_Leg_R",
+      "overlapping_face_pairs": 0
+    },
+    {
+      "a": "Dress_Chiton",
+      "b": "Body_Arm_L",
+      "overlapping_face_pairs": 661
+    },
+    {
+      "a": "Dress_Chiton",
+      "b": "Body_Arm_R",
+      "overlapping_face_pairs": 668
+    },
+    {
+      "a": "Sash_Blue",
+      "b": "Dress_Chiton",
+      "overlapping_face_pairs": 0
+    },
+    {
+      "a": "Sash_Tail",
+      "b": "Dress_Chiton",
+      "overlapping_face_pairs": 0
+    }
+  ],
+  "materials": [
+    {
+      "name": "M_Skin",
+      "present": true,
+      "nodes": 8,
+      "base_color": [
+        0.47200000286102295,
+        0.2879999876022339,
+        0.2160000056028366,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5199999809265137,
+      "transmission": 0.0,
+      "subsurface": 0.14000000059604645
+    },
+    {
+      "name": "M_Hair",
+      "present": true,
+      "nodes": 4,
+      "base_color": [
+        0.11800000071525574,
+        0.057999998331069946,
+        0.017999999225139618,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.46000000834465027,
+      "transmission": 0.0,
+      "subsurface": 0.0
+    },
+    {
+      "name": "M_Gold",
+      "present": true,
+      "nodes": 6,
+      "base_color": [
+        0.9440000057220459,
+        0.699999988079071,
+        0.28999999165534973,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.1599999964237213,
+      "transmission": 0.0,
+      "subsurface": 0.0
+    },
+    {
+      "name": "M_Sapphire",
+      "present": true,
+      "nodes": 2,
+      "base_color": [
+        0.019999999552965164,
+        0.07500000298023224,
+        0.33000001311302185,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.03500000014901161,
+      "transmission": 1.0,
+      "subsurface": 0.0
+    },
+    {
+      "name": "M_Emerald",
+      "present": true,
+      "nodes": 2,
+      "base_color": [
+        0.012000000104308128,
+        0.1899999976158142,
+        0.06199999898672104,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.04500000178813934,
+      "transmission": 1.0,
+      "subsurface": 0.0
+    },
+    {
+      "name": "M_Fabric_White",
+      "present": true,
+      "nodes": 6,
+      "base_color": [
+        0.8450000286102295,
+        0.8379999995231628,
+        0.8199999928474426,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.6200000047683716,
+      "transmission": 0.0,
+      "subsurface": 0.0
+    },
+    {
+      "name": "M_Cape_Crimson",
+      "present": true,
+      "nodes": 4,
+      "base_color": [
+        0.24500000476837158,
+        0.019999999552965164,
+        0.029999999329447746,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5799999833106995,
+      "transmission": 0.0,
+      "subsurface": 0.0
+    },
+    {
+      "name": "M_Sceptre_Metal",
+      "present": true,
+      "nodes": 6,
+      "base_color": [
+        0.9300000071525574,
+        0.7350000143051147,
+        0.36000001430511475,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.2199999988079071,
+      "transmission": 0.0,
+      "subsurface": 0.0
+    },
+    {
+      "name": "M_Sceptre_Gem",
+      "present": true,
+      "nodes": 2,
+      "base_color": [
+        0.029999999329447746,
+        0.10999999940395355,
+        0.41999998688697815,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.029999999329447746,
+      "transmission": 1.0,
+      "subsurface": 0.0
+    }
+  ],
+  "renders": {
+    "face": [
+      "CAM_Face_45L.png",
+      "CAM_Face_45R.png",
+      "CAM_Face_Front_Closeup.png"
+    ],
+    "profiles": [
+      "CAM_Body_Side.png",
+      "CAM_Face_Profile_L.png",
+      "CAM_Face_Profile_R.png"
+    ],
+    "full_body": [
+      "CAM_Body_Back.png",
+      "CAM_Body_Front.png"
+    ],
+    "three_quarter": [
+      "CAM_Body_ThreeQuarter.png"
+    ],
+    "final": [
+      "CAM_Presentation.png"
+    ],
+    "contact_sheet": "contact_sheet.png"
+  }
+}

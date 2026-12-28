@@ -4,3 +4,14 @@ __pycache__/
 *.class
 .venv/
 venv/
+
+# Blender / project artifacts
+Greek_Queen_Project/**/*.blend1
+.venv/
+
+# Greek Queen Project: regenerable large exports (see models/README.md)
+Greek_Queen_Project/models/character_meshes/*.obj
+Greek_Queen_Project/models/character_meshes/*.glb
+Greek_Queen_Project/models/character_meshes/*.mtl
+Greek_Queen_Project/renders/_preview/
+Greek_Queen_Project/**/*.blend1
