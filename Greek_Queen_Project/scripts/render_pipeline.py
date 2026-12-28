@@ -76,6 +76,9 @@ def render_views(preset_name: str, cameras: list[str] | None, out_root: str,
         sc.camera = cam
         rx, ry = _settings_for(name, preset)
         sc.render.resolution_x, sc.render.resolution_y = rx, ry
+        # the close-up frames are filled by lit skin, so the same rig over-exposes
+        # them; a half-stop pull keeps the face views comparable to the body ones
+        sc.view_settings.exposure = -0.9 if name.startswith("CAM_Face") else 0.0
         sub = CAMERA_DIRS.get(name, "final")
         outdir = os.path.join(out_root, sub)
         os.makedirs(outdir, exist_ok=True)

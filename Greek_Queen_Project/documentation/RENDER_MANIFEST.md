@@ -1,7 +1,8 @@
 # Render Manifest — Greek Queen
 
 Engine: **Cycles CPU**, 32 samples, adaptive sampling (threshold 0.02),
-OpenImageDenoise, AgX + "AgX – Medium High Contrast".
+OpenImageDenoise, AgX + "AgX – Medium High Contrast". The five face cameras use
+−0.9 EV so the close-ups are not over-exposed relative to the body frames.
 Lighting rig is fixed in world space, so all views share identical illumination.
 
 ## Cameras (all present in `blender/Greek_Queen_Final.blend`)
@@ -13,10 +14,10 @@ Lighting rig is fixed in world space, so all views share identical illumination.
 | `CAM_Face_45R` | face | 100 mm | +35° | 2° | 0.62 m | `renders/face/` |
 | `CAM_Face_Profile_L` | face | 100 mm | −90° | 2° | 0.62 m | `renders/profiles/` |
 | `CAM_Face_Profile_R` | face | 100 mm | +90° | 2° | 0.62 m | `renders/profiles/` |
-| `CAM_Body_Front` | body (Z 0.95) | 85 mm | 0° | 4° | 3.6 m | `renders/full_body/` |
-| `CAM_Body_ThreeQuarter` | body | 85 mm | −35° | 4° | 3.6 m | `renders/three_quarter/` |
-| `CAM_Body_Side` | body | 85 mm | −90° | 4° | 3.6 m | `renders/profiles/` |
-| `CAM_Body_Back` | body | 85 mm | 180° | 4° | 3.6 m | `renders/full_body/` |
+| `CAM_Body_Front` | body (Z 0.88) | 85 mm | 0° | 3° | 4.55 m | `renders/full_body/` |
+| `CAM_Body_ThreeQuarter` | body | 85 mm | −35° | 3° | 4.55 m | `renders/three_quarter/` |
+| `CAM_Body_Side` | body | 85 mm | −90° | 3° | 4.55 m | `renders/profiles/` |
+| `CAM_Body_Back` | body | 85 mm | 180° | 3° | 4.55 m | `renders/full_body/` |
 | `CAM_Presentation` | body, f/5.6 DOF | 70 mm | −28° | 7° | 4.3 m | `renders/final/` |
 
 Consistent focal lengths per category (100 mm face / 85 mm body) are what make
@@ -33,8 +34,9 @@ frame-to-frame comparison between iterations meaningful.
 | `LGT_Top` | Area | 130 W | 1.0 m | 1.00, 0.98, 0.95 | crown/hair |
 | World | Background | 0.30 | – | 0.055, 0.058, 0.065 | ambient |
 
-Studio set: seamless cyclorama sweep (`Studio_Cyclorama`) and a marble plinth
-(`Studio_Plinth`) for a neutral inspection background.
+Studio set: a **360-degree revolved cyclorama** (`Studio_Cyclorama`) so every
+azimuth shares one continuous background. There is no plinth: the character
+stands on the studio floor.
 
 ## Deliverable images
 
